@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TechCo Sales Dashboard</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
+  </head>
+  <body>
+
+    <!-- Header -->
+    <header>
+      <div class="header-left">
+        <h1>⚡ TechCo</h1>
+        <p>Sales Analytics Dashboard</p>
+      </div>
+      <div class="header-right">
+        <p id="date"></p>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+
+      <!-- KPI Cards -->
+      <section class="kpi-grid">
+        <div class="kpi-card">
+          <p class="kpi-label">Total Revenue</p>
+          <h2 class="kpi-value">$248,500</h2>
+          <p class="kpi-change positive">▲ 12.5% vs last month</p>
+        </div>
+        <div class="kpi-card">
+          <p class="kpi-label">Total Orders</p>
+          <h2 class="kpi-value">1,847</h2>
+          <p class="kpi-change positive">▲ 8.2% vs last month</p>
+        </div>
+        <div class="kpi-card">
+          <p class="kpi-label">Avg Order Value</p>
+          <h2 class="kpi-value">$134.50</h2>
+          <p class="kpi-change positive">▲ 3.9% vs last month</p>
+        </div>
+        <div class="kpi-card">
+          <p class="kpi-label">Conversion Rate</p>
+          <h2 class="kpi-value">3.24%</h2>
+          <p class="kpi-change negative">▼ 0.5% vs last month</p>
+        </div>
+      </section>
+
+      <!-- Charts -->
+      <section class="charts-grid">
+        <div class="chart-card">
+          <h3>Monthly Revenue</h3>
+          <canvas id="revenueChart"></canvas>
+        </div>
+        <div class="chart-card">
+          <h3>Orders by Product Category</h3>
+          <canvas id="categoryChart"></canvas>
+        </div>
+      </section>
+
+      <!-- Recent Orders Table -->
+      <section class="table-section">
+        <h3>Recent Orders</h3>
+        <div class="table-wrapper">
+          <table>
+            <thead>
+              <tr>
+                <th>Order ID</th>
+                <th>Customer</th>
+                <th>Product</th>
+                <th>Amount</th>
+                <th>Status</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>#TC-1042</td>
+                <td>Sarah Johnson</td>
+                <td>Pro Laptop X1</td>
+                <td>$1,299</td>
+                <td><span class="badge completed">Completed</span></td>
+              </tr>
+              <tr>
+                <td>#TC-1041</td>
+                <td>James Mwangi</td>
+                <td>Wireless Earbuds</td>
+                <td>$89</td>
+                <td><span class="badge pending">Pending</span></td>
+              </tr>
+              <tr>
+                <td>#TC-1040</td>
+                <td>Aisha Patel</td>
+                <td>Smart Watch S3</td>
+                <td>$349</td>
+                <td><span class="badge completed">Completed</span></td>
+              </tr>
+              <tr>
+                <td>#TC-1039</td>
+                <td>Luca Rossi</td>
+                <td>USB-C Hub Pro</td>
+                <td>$59</td>
+                <td><span class="badge cancelled">Cancelled</span></td>
+              </tr>
+              <tr>
+                <td>#TC-1038</td>
+                <td>Mbali Sitole</td>
+                <td>Gaming Mouse X</td>
+                <td>$79</td>
+                <td><span class="badge completed">Completed</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
